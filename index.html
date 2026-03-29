@@ -1,0 +1,46 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Parquímetro</title>
+</head>
+<body>
+    <h1>Parquímetro</h1>
+    <p>Insira o valor desejado para calcular o tempo de permanência no estacionamento.</p>
+
+
+    <input type="number" id="valor" placeholder="Digite o valor em R$">
+    <button onclick="calcular()">Calcular</button>
+
+    <p id="resultado"></p>
+
+    <h2>Tabela de Valores</h2>
+
+    <table border="1">
+        <thead>
+            <tr>
+                <th>Valor</th>
+                <th>Tempo</th>
+            </tr>
+        </thead>
+        <tbody>
+            <tr>
+                <td>R$ 1,00</td>
+                <td>30 minutos</td>
+            </tr>
+            <tr>
+                <td>R$ 1,75</td>
+                <td>60 minutos</td>
+            </tr>
+            <tr>
+                <td>R$ 3,00</td>
+                <td>120 minutos (máximo)</td>
+            </tr>
+        </tbody>
+    </table>
+
+
+    <script src="scripts.js" defer></script>
+</body>
+</html>
